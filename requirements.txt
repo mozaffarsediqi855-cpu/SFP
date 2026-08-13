@@ -1,0 +1,12 @@
+# License Generator — Python Dependencies
+# Python 3.13+
+
+# GUI Framework
+customtkinter>=5.2.0
+
+# Cryptography
+cryptography>=42.0.0
+
+# Hardware ID (Windows WMI) — needed if generator validates HWIDs
+wmi>=1.5.1
+pywin32>=306

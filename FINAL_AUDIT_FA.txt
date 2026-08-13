@@ -1,0 +1,33 @@
+گزارش بررسی نهایی — SFP Finance Pro v1.0.0
+
+اصلاحات اصلی:
+1) لوگوی رسمی SFP به‌عنوان هویت ثابت برنامه تعیین شد.
+2) برندهای قدیمی Master Saraf / ماستر صراف / MS حذف شدند.
+3) لوگوی SFP در Splash، Login، Dashboard، عنوان پنجره‌ها، آیکن EXE، PDF و صورت‌حساب HTML اعمال شد.
+4) فایل ICO رسمی برای EXE و Setup ساخته شد.
+5) فایل PyInstaller با assets، translations و داده‌های CustomTkinter اصلاح شد.
+6) داده‌های مشتریان در نسخه EXE داخل %APPDATA%\SFP Finance Pro ذخیره می‌شوند تا با آپدیت حذف نشوند.
+7) فایل Inno Setup برای نصب و آپدیت بدون حذف اطلاعات کاربر افزوده شد.
+8) requirements.txt با UTF-8 و وابستگی‌های ضروری بازسازی شد.
+9) فایل‌های build/dist/.venv و کش‌های قدیمی از بسته تحویلی حذف شدند.
+
+سه دور بررسی انجام‌شده:
+- دور اول: کامپایل تمام فایل‌های Python بدون خطای نحوی.
+- دور دوم: واردکردن ماژول‌های اصلی برنامه بدون خطای Import.
+- دور سوم: بررسی سلامت SQLite، JSON تنظیمات، PNG، ICO و فایل‌های ساخت.
+
+نتایج:
+- Python compile: OK
+- Core imports: OK
+- SQLite PRAGMA integrity_check: ok
+- settings.json: OK
+- Official PNG/ICO: OK
+- Legacy brand search: no matches
+
+روش ساخت EXE روی ویندوز:
+1) محیط .venv را فعال کنید.
+2) python -m pip install -r requirements.txt
+3) build_exe.bat را اجرا کنید.
+4) فایل اجرایی در dist\SFP Finance Pro\SFP Finance Pro.exe ساخته می‌شود.
+5) پس از نصب Inno Setup 6، build_installer.bat را اجرا کنید.
+6) Setup نهایی در installer_output ساخته می‌شود.
